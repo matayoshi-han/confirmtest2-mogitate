@@ -1,0 +1,10 @@
+.header{
+    width: 100%;
+    height: 53px;
+    background-color: #ffffff;
+}
+
+.header__heading{
+    margin: auto 10px;
+    font-style: italic;
+}
