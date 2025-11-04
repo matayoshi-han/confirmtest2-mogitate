@@ -1,0 +1,39 @@
+.product-form__group {
+    width: 85%;
+    margin: 0 0 0 auto;
+    flex-wrap: wrap;
+    display: flex;
+    justify-content: space-between;
+}
+
+.product-form__item{
+    width: 30%;
+    box-shadow: 0px 0px 10px 0px #0000001A;
+    margin: 10px;
+    background-color: #ffffff;
+}
+
+img{
+    width: 100%;
+}
+
+a{
+    text-decoration: none;
+    color: #4B4B4B;
+}
+
+.product__heading-btn{
+    text-decoration: none;
+    color: #4B4B4B;
+    font-weight: 600;
+    font-family: "Hiragino Kaku Gothic Pro";
+}
+
+.product-form__item-list{
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    padding: 0 20px;
+    font-size: 20px;
+    font-weight: 400;
+}

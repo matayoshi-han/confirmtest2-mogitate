@@ -1,0 +1,38 @@
+.detail-form{
+    width: 85%;
+
+}
+
+
+
+.detail-form__block{
+    width: 800px;
+    height: 322px;
+    display: grid;
+    grid-template-rows: 77px 30px 77px 30px 77px;
+    grid-template-columns: 322px 30px 396px;
+}
+
+.detail-form__input-img{
+    grid-row: 1/5;
+    grid-column: 1/2;
+}
+
+.detail-form__input-name{
+    grid-row: 1/2;
+    grid-column: 3/4;
+    display: grid;
+}
+
+.detail-form__input-price{
+    grid-row: 3/4;
+    grid-column: 3/4;
+    display: grid;
+}
+
+.detail-form__input-season{
+    grid-row: 5/6;
+    grid-column: 3/4;
+    display: grid;
+}
+
